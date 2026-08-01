@@ -531,3 +531,9 @@ input:focus, textarea:focus{
   .card-grid, .work-grid, .steps{ grid-template-columns: 1fr; }
   .footer-inner{ flex-direction: column; gap: 12px; text-align: center; }
 }
+
+.work-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
